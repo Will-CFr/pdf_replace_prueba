@@ -1,0 +1,29 @@
+%FDF-1.2
+1 0 obj
+<<
+/FDF <<
+/Fields [
+<< /T (REGISTRO) /V (HVAC.01-082) >>
+<< /T (FECHA) /V () >>
+<< /T (EQUIPO) /V (IC-S-04) >>
+<< /T (EJES) /V (C-D / 1-2) >>
+<< /T (PISO_SECTOR) /V (SÓTANO / S2) >>
+<< /T (TIPO) /V (INYECTOR) >>
+<< /T (MODELO) /V (SQ-160) >>
+<< /T (CAUDAL) /V (2367 CFM) >>
+<< /T (SERIE) /V () >>
+<< /T (PRESION) /V (0.76 in wg) >>
+<< /T (POTENCIA) /V (372 W / 230 V / 1Ø / 60 Hz) >>
+<< /T (COMENTARIOS 1) /V () >>
+<< /T (SKT) /V (31410-TS-SK-ME-VF-S1-0017_1) >>
+<< /T (SUBTITULO) /V (INYECTOR IC-S-04) >>
+<< /T (IM) /V (IM-01) >>
+<< /T (Check Box4.10.0) /V /S#ED /AS / >>
+<< /T (Check Box4.10.2) /V /Off /AS / >>
+]
+>>
+>>
+endobj
+trailer
+<< /Root 1 0 R >>
+%%EOF
