@@ -7,7 +7,7 @@ import re # importamos la libreria os para poder crear carpetas
 # RUTA DONDE SE CREARÁN LAS CARPETAS
 # -----------------------------------
 
-ruta_file = r"C:\Users\COLD-BIM4\Desktop\PROCORE"
+ruta_file = r"D:\01_TRABAJO"
 
 # Crear la carpeta principal si no existe
 os.makedirs(ruta_file, exist_ok=True)
