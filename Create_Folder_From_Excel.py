@@ -7,7 +7,7 @@ import re # importamos la libreria os para poder crear carpetas
 # RUTA DONDE SE CREARÁN LAS CARPETAS
 # -----------------------------------
 
-ruta_file = r"C:\Users\COLD-BIM4\vdiseno\THSSB - COLD IMPORT\PLANOS REV6"
+ruta_file = r"F:\08_LIBROS DE LA UNIVERSIDAD"
 
 # Crear la carpeta principal si no existe
 os.makedirs(ruta_file, exist_ok=True)
