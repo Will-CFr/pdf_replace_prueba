@@ -75,9 +75,9 @@ def mapear_checkboxes(writer, datos):
 # ===============================
 
 
-excel_path = r"C:\Users\TERMO SISTEMAS\Desktop\Biblioteca 2025\PROTOCOLOS_CALIDAD\HVAC16-FC-ARRANQUE\ARR_FC_DATOS.xlsx"
+excel_path = r"C:\Users\Williamcf\Downloads\CALIDAD_BULIMA\ARR_FC_DATOS.xlsx"
 sheets = ["UBICACIÓN", "DIMESIONES", "SEC", "VELOCIDAD MEDIDA", "CAUDAL_MEDIDO", "CAUDAL_ESPERADO", "V_I","ITEM"]
-carpeta_pdfs = r"C:\Users\TERMO SISTEMAS\Desktop\Biblioteca 2025\PROTOCOLOS_CALIDAD\HVAC16-FC-ARRANQUE\P0\COMBINADOS"
+carpeta_pdfs = r"C:\Users\Williamcf\Downloads\CALIDAD_BULIMA\TODOS"
 
 #carpeta_pdfs = input("Introduce la ruta de la carpeta con los PDFs a modificar: ")
 
