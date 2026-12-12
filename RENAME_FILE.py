@@ -5,15 +5,15 @@ import os
 #ruta = r"C:\Users\TERMO SISTEMAS\Desktop\Biblioteca 2025\PROTOCOLOS_CALIDAD\HVAC16-FC-ARRANQUE\P1_P2\FC_CULMINADO\Modificados"
 ruta = input("Introduce la ruta de la carpeta con los PDFs a renombrar: ")
 #ruta = r"C:\Users\TERMO SISTEMAS\Desktop\Biblioteca 2025\PROTOCOLOS_CALIDAD\HVAC16-FC-ARRANQUE\P3\PLANO_ACTUALIZADO_R1"
-old_text = "31410-PC-TS-011 PROTOCOLO DE INSPECCIÓN DE REJILLAS Y DIFUSORES REV0"
+old_text = "Copy 1"
 #old_text = input("Ingrese el texto a reemplazar en los nombres de los archivos: ")
 #new_text = input("Ingrese el nuevo texto para reemplazar: ")
-new_text = "31410-PC-TS-015 FORMATO DE PRUEBA DE ARRANQUE DE VENTILACIÓN MECÁNICA"
+new_text = ""
 
 # tengo que recorrer los archivos de la carpeta y renombrarlos uno por uno, cambiando el texto viejo por el nuevo en el nombre del archivo.
 contador = 0
 for archivo in os.listdir(ruta): #os.listdir(ruta) me devuelve una lista con los nombres de los archivos en la carpeta, entonces puedo recorrer esa lista con un for.
-    if archivo.lower().endswith(".pdf"):
+    if archivo.lower().endswith(".dwg"):
         new_name = archivo.replace(old_text, new_text)
         
         if archivo != new_name:
